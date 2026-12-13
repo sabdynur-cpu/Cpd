@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CPD RPM South — Полицейский департамент юга штата РПМ</title>
+<meta name="description" content="Официальный сайт полицейского департамента CPD RPM South: подразделения, командование, набор сотрудников и контакты. Юрисдикция — юг штата РПМ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --navy:#08172b;
+  --navy2:#0a1e36;
+  --navy3:#0d2748;
+  --surface:#0c2138;
+  --ink:#eaf1f8;
+  --muted:#8fa0b6;
+  --gold:#d4a844;
+  --gold2:#f0c868;
+  --red:#e63946;
+  --red2:#b82633;
+  --line:rgba(212,168,68,.18);
+  --line2:rgba(234,241,248,.09);
+  --blue:#2b6cb0;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--navy);color:var(--ink);font:400 16px/1.65 Onest,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:40}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:Oswald,Onest,system-ui,sans-serif;line-height:1.08;margin:0;font-weight:600;letter-spacing:.01em;text-transform:uppercase}
+h1{letter-spacing:.02em;font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:600 12px Onest,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.eyebrow .num{color:var(--muted);font-family:Oswald,sans-serif;font-weight:500}
+
+/* ---------- ALERT BAR ---------- */
+.alertbar{background:linear-gradient(90deg,var(--red),var(--red2));color:#fff;font-size:14px;font-weight:500;position:relative;z-index:31}
+.alert-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:9px 24px;flex-wrap:wrap}
+.alert-item{display:inline-flex;align-items:center;gap:9px}
+.alert-item b{font-family:Oswald,sans-serif;font-weight:600;font-size:17px;letter-spacing:.06em}
+.alert-item .dot{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 #fff;animation:pulse 1.6s infinite}
+.alert-item.muted{opacity:.9}
+@keyframes pulse{70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+
+/* ---------- NAVBAR ---------- */
+.navbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--navy) 88%,transparent);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:80px;gap:24px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand-badge{width:46px;height:54px;flex:none;filter:drop-shadow(0 4px 10px rgba(212,168,68,.25))}
+.brand-text{display:flex;flex-direction:column;min-width:0}
+.brand-text b{font-family:Oswald,sans-serif;font-weight:600;font-size:17px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.brand-text small{color:var(--muted);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+nav{display:flex;gap:2px}
+nav a{padding:9px 14px;border-radius:4px;font-weight:500;font-size:15px;color:var(--ink);transition:background .2s,color .2s;position:relative}
+nav a:hover{background:var(--line2);color:var(--gold2)}
+.nav-call{display:none;align-items:center;gap:8px;padding:9px 14px;background:var(--red);color:#fff;border-radius:6px;font-weight:600;font-size:14px;font-family:Oswald,sans-serif;letter-spacing:.04em}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;padding:72px 0 80px;overflow:hidden;background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line2) 1px,transparent 1px),linear-gradient(90deg,var(--line2) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 30%,black 15%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 30%,black 15%,transparent 70%);opacity:.6;pointer-events:none}
+.hero::after{content:"";position:absolute;width:800px;height:800px;top:-320px;right:-260px;border-radius:50%;background:radial-gradient(circle,rgba(43,108,176,.22),transparent 65%);pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid var(--line);border-radius:4px;font:600 11px Onest,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);background:rgba(212,168,68,.06);margin-bottom:22px}
+.hero-tag::before{content:"";width:14px;height:2px;background:var(--gold);border-radius:2px}
+.hero h1{font-size:clamp(38px,6.2vw,72px);margin-bottom:24px;line-height:1.02}
+.hero h1 .gold{color:var(--gold2);font-weight:700}
+.hero .lead{max-width:54ch;color:var(--muted);font-size:18px;line-height:1.6}
+.hero .lead b{color:var(--ink);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:6px;font:600 15px Onest,sans-serif;letter-spacing:.02em;border:1.5px solid transparent;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.emergency{background:var(--red);color:#fff;box-shadow:0 10px 28px -12px var(--red)}
+.btn.emergency:hover{background:var(--red2);box-shadow:0 16px 32px -14px var(--red)}
+.btn.gold{background:var(--gold);color:#08172b;box-shadow:0 10px 26px -12px rgba(212,168,68,.6)}
+.btn.gold:hover{background:var(--gold2)}
+.btn.ghost{border-color:rgba(212,168,68,.55);color:var(--gold2)}
+.btn.ghost:hover{background:rgba(212,168,68,.1);border-color:var(--gold)}
+
+.hero-badge{display:flex;justify-content:center}
+.hero-badge svg{width:100%;max-width:400px;height:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.5)) drop-shadow(0 0 40px rgba(212,168,68,.18));animation:badgeFloat 7s ease-in-out infinite}
+@keyframes badgeFloat{50%{transform:translateY(-10px)}}
+
+/* ---------- STATS ---------- */
+.stats{padding:0;position:relative;z-index:2}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:-40px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);position:relative}
+.stat{background:var(--surface);padding:28px 22px;text-align:center}
+.stat b{display:block;font:700 clamp(28px,3.4vw,40px)/1 Oswald,sans-serif;color:var(--gold2);letter-spacing:.02em;margin-bottom:10px}
+.stat span{color:var(--muted);font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+
+/* ---------- SECTIONS ---------- */
+section{padding:100px 0;position:relative}
+section.alt{background:var(--navy2)}
+.section-head{margin-bottom:56px}
+.section-head h2{font-size:clamp(28px,4.2vw,46px);position:relative;padding-bottom:22px}
+.section-head h2::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:3px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px}
+.section-head p.sub{color:var(--muted);max-width:60ch;margin-top:16px;font-size:17px}
+
+/* ---------- ABOUT ---------- */
+.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:56px;align-items:start}
+.about-text p{font-size:17px;color:#c8d4e2;margin:0 0 16px;max-width:62ch}
+.about-text p strong{color:var(--ink)}
+.about-facts{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px 24px}
+.about-facts>div{padding:18px 0;border-bottom:1px solid var(--line2);display:flex;flex-direction:column;gap:6px}
+.about-facts>div:last-child{border-bottom:none}
+.about-facts small{color:var(--muted);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.about-facts b{font-size:16px;color:var(--ink);font-weight:500}
+
+/* ---------- DIVISIONS ---------- */
+.div-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.div-card{position:relative;background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:32px 28px;transition:transform .3s,border-color .3s,background .3s;overflow:hidden}
+.div-card::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--gold),transparent);opacity:0;transition:opacity .3s}
+.div-card:hover{transform:translateY(-6px);border-color:var(--line);background:var(--navy3)}
+.div-card:hover::before{opacity:1}
+.div-card svg{width:44px;height:44px;stroke:var(--gold2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:22px;transition:transform .4s}
+.div-card:hover svg{transform:scale(1.1)}
+.div-card h3{font-size:18px;margin-bottom:10px;color:var(--ink);letter-spacing:.03em}
+.div-card p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}
+.div-card .tag{position:absolute;top:20px;right:24px;font:600 11px Oswald,sans-serif;letter-spacing:.15em;color:var(--muted);opacity:.6}
+
+/* ---------- COMMAND ---------- */
+.staff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.staff{background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:32px 24px;text-align:center;transition:transform .3s,border-color .3s}
+.staff:hover{transform:translateY(-6px);border-color:var(--line)}
+.staff .avatar{width:88px;height:88px;margin:0 auto 20px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--navy3),var(--navy));border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font:700 28px Oswald,sans-serif;color:var(--gold2);letter-spacing:.05em;box-shadow:0 0 0 4px rgba(212,168,68,.08)}
+.staff h3{font-size:17px;margin-bottom:6px;letter-spacing:.04em}
+.staff small{color:var(--muted);font-size:13px;display:block;margin-bottom:12px;letter-spacing:.05em}
+.staff .rank{display:inline-block;font:600 11px Oswald,sans-serif;letter-spacing:.14em;color:var(--gold);padding:4px 12px;border:1px solid var(--line);border-radius:999px;text-transform:uppercase}
+
+/* ---------- JOIN ---------- */
+.join{background:linear-gradient(180deg,var(--navy2),var(--navy));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.join-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.join h2{font-size:clamp(30px,4.4vw,48px);margin-bottom:20px}
+.join h2 .gold{color:var(--gold2)}
+.join p.lead{color:#c8d4e2;font-size:17px;margin:0 0 28px;max-width:56ch}
+.req-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.req-list li{display:flex;align-items:flex-start;gap:12px;color:var(--ink);font-size:16px}
+.req-list li::before{content:"";flex:none;width:20px;height:20px;border-radius:4px;background:rgba(212,168,68,.15);border:1px solid var(--gold);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0c868' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4 10-10'/%3E%3C/svg%3E");background-size:14px;background-repeat:no-repeat;background-position:center;margin-top:2px}
+.join-cta{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:40px 32px;text-align:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.join-cta .big{font:700 48px/1 Oswald,sans-serif;color:var(--gold2);letter-spacing:.03em;margin-bottom:8px}
+.join-cta .label{color:var(--muted);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin-bottom:24px}
+.join-cta .btn{width:100%;margin-bottom:14px}
+.join-cta small{color:var(--muted);font-size:13px;display:block}
+
+/* ---------- CONTACT ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.contact-card{background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:30px 28px;position:relative;transition:border-color .3s,transform .3s}
+.contact-card:hover{border-color:var(--line);transform:translateY(-4px)}
+.contact-card small{color:var(--muted);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;display:block;margin-bottom:14px}
+.contact-card a.big,.contact-card b.big{display:block;font:700 clamp(22px,3vw,32px)/1.1 Oswald,sans-serif;color:var(--gold2);text-decoration:none;letter-spacing:.02em;margin-bottom:10px}
+.contact-card a.big:hover{color:var(--gold)}
+.contact-card p{margin:0;color:var(--muted);font-size:14px}
+.contact-card.red::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:var(--red);border-radius:8px 8px 0 0}
+.contact-card.red b.big,.contact-card.red a.big{color:#ff8a92}
+.contact-card.red small{color:#ff8a92}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--navy);border-top:1px solid var(--line);padding:36px 0 44px;color:var(--muted);font-size:14px}
+.footer-inner{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.footer-inner b{color:var(--ink);font-weight:600;letter-spacing:.04em}
+
+/* ---------- REVEAL ---------- */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:960px){
+  .hero-inner,.about-grid,.join-inner{grid-template-columns:1fr;gap:44px}
+  .hero-badge{order:-1}
+  .hero-badge svg{max-width:280px}
+  .div-grid,.staff-grid{grid-template-columns:repeat(2,1fr)}
+  section{padding:72px 0}
+  .stats-grid{grid-template-columns:repeat(2,1fr);margin-top:-30px}
+  nav{display:none}
+  .nav-call{display:inline-flex}
+}
+@media (max-width:560px){
+  .div-grid,.staff-grid,.contact-grid{grid-template-columns:1fr}
+  .alert-inner{justify-content:center;text-align:center}
+  .alert-item.muted{display:none}
+  .brand-text small{display:none}
+  .bar{height:72px}
+  .hero{padding:48px 0 60px}
+  section{padding:56px 0}
+  .section-head{margin-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ALERT BAR -->
+<div class="alertbar">
+  <div class="wrap alert-inner">
+    <span class="alert-item"><span class="dot"></span>Экстренный вызов — <b>911</b></span>
+    <span class="alert-item muted">Не экстренный вызов — <b>8 (800) 100-02-02</b></span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <div class="navbar">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="CPD RPM South">
+        <svg class="brand-badge" viewBox="0 0 240 280" aria-hidden="true">
+          <defs>
+            <linearGradient id="bGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1a3d6b"/><stop offset="100%" stop-color="#0c2342"/>
+            </linearGradient>
+            <linearGradient id="gGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f0c868"/><stop offset="100%" stop-color="#b8902e"/>
+            </linearGradient>
+          </defs>
+          <path d="M120 6 L226 48 V132 C226 202 178 258 120 274 C62 258 14 202 14 132 V48 Z" fill="url(#bGrad)" stroke="url(#gGrad)" stroke-width="4"/>
+          <path d="M120 26 L206 62 V130 C206 190 168 240 120 254 C72 240 34 190 34 130 V62 Z" fill="none" stroke="url(#gGrad)" stroke-width="1.5" opacity=".65"/>
+          <path d="M120 63 L129.99 91.24 L159.94 92.02 L136.17 110.25 L144.68 138.98 L120 122 L95.32 138.98 L103.83 110.25 L80.06 92.02 L110.01 91.24 Z" fill="url(#gGrad)"/>
+          <text x="120" y="176" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="30" fill="url(#gGrad)" letter-spacing="2">CPD</text>
+          <text x="120" y="198" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="500" font-size="13" fill="#8fa0b6" letter-spacing="3">RPM SOUTH</text>
+          <text x="120" y="224" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="500" font-size="8" fill="url(#gGrad)" letter-spacing="2" opacity=".85">POLICE DEPARTMENT</text>
+        </svg>
+        <div class="brand-text">
+          <b>CPD · RPM SOUTH</b>
+          <small>Полицейский департамент</small>
+        </div>
+      </a>
+      <nav aria-label="Разделы">
+        <a href="#about">О нас</a>
+        <a href="#divisions">Подразделения</a>
+        <a href="#command">Командование</a>
+        <a href="#join">Набор</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a class="nav-call" href="tel:911">🚨 911</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <span class="hero-tag">Официальный сайт · Юрисдикция RPM South</span>
+      <h1>Служба.<br>Честь.<br><span class="gold">Порядок.</span></h1>
+      <p class="lead"><b>CPD RPM South</b> — полицейский департамент юга штата РПМ. Обеспечиваем общественный порядок, реагируем на вызовы 24/7 и защищаем граждан на вверенной территории.</p>
+      <div class="hero-cta">
+        <a class="btn emergency" href="tel:911">🚨 911 · Экстренный вызов</a>
+        <a class="btn ghost" href="#about">О департаменте</a>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <svg viewBox="0 0 240 280" role="img" aria-label="Эмблема CPD RPM South">
+        <defs>
+          <linearGradient id="bGrad2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1a3d6b"/><stop offset="100%" stop-color="#0c2342"/>
+          </linearGradient>
+          <linearGradient id="gGrad2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f0c868"/><stop offset="50%" stop-color="#d4a844"/><stop offset="100%" stop-color="#b8902e"/>
+          </linearGradient>
+          <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="2.5" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <!-- outer shield -->
+        <path d="M120 6 L226 48 V132 C226 202 178 258 120 274 C62 258 14 202 14 132 V48 Z" fill="url(#bGrad2)" stroke="url(#gGrad2)" stroke-width="3"/>
+        <!-- inner border -->
+        <path d="M120 26 L206 62 V130 C206 190 168 240 120 254 C72 240 34 190 34 130 V62 Z" fill="none" stroke="url(#gGrad2)" stroke-width="1.5" opacity=".7"/>
+        <!-- inner dark panel -->
+        <path d="M120 40 L196 72 V128 C196 182 162 228 120 242 C78 228 44 182 44 128 V72 Z" fill="rgba(8,23,43,.55)"/>
+        <!-- star -->
+        <path d="M120 63 L129.99 91.24 L159.94 92.02 L136.17 110.25 L144.68 138.98 L120 122 L95.32 138.98 L103.83 110.25 L80.06 92.02 L110.01 91.24 Z" fill="url(#gGrad2)" filter="url(#goldGlow)"/>
+        <!-- text -->
+        <text x="120" y="176" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="30" fill="url(#gGrad2)" letter-spacing="2">CPD</text>
+        <text x="120" y="198" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="500" font-size="13" fill="#8fa0b6" letter-spacing="3">RPM SOUTH</text>
+        <text x="120" y="224" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="500" font-size="8" fill="url(#gGrad2)" letter-spacing="2" opacity=".85">POLICE DEPARTMENT</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Ключевые показатели">
+  <div class="wrap">
+    <div class="stats-grid rv">
+      <div class="stat"><b>240+</b><span>Офицеров</span></d
